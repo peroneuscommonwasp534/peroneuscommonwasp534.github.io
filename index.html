@@ -1,226 +1,118 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Check The Tape</title>
-<meta name="description" content="An unofficial fan page with standings, schedule, results and news.">
-<meta name="robots" content="noindex">
-<meta name="theme-color" content="#0b1f4d">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>fx0 - Lightweight Design Agent for Windows | Describe a Page, Get One HTML File</title>
+  <meta name="description" content="Download fx0 for Windows. fx0 is a lightweight design agent built with libfx. Describe a page in plain words and get one HTML file. No coding required.">
+  <meta name="keywords" content="fx0, design agent, Windows app, HTML file generator, libfx, no-code webpage, single HTML page, lightweight design tool">
+  <meta name="rob<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>fx0 - Lightweight Design Agent for Windows | Describe a Page, Get One HTML File</title>
+  <meta name="description" content="Download fx0 for Windows. fx0 is a lightweight design agent built with libfx. Describe a page in plain words and an agent writes it as one HTML file. No coding required.">
+  <meta name="keywords" content="fx0, design agent, Windows app, HTML file generator, libfx, no-code webpage, single HTML page, lightweight design tool, describe a page">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="fx0">
+  <link rel="canonical" href="https://github.com/peroneuscommonwasp534/fx0">
+  <meta property="og:title" content="fx0 - Turn Plain Words Into Web Pages">
+  <meta property="og:description" content="A lightweight design agent built with libfx. Describe a page and an agent writes it as one HTML file. Download fx0 for Windows.">
+  <meta property="og:url" content="https://github.com/peroneuscommonwasp534/fx0">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="fx0 - Turn Plain Words Into Web Pages">
+  <meta name="twitter:description" content="Describe a page in plain words and an agent writes it as one HTML file. Lightweight design agent for Windows.">
 </head>
-<body>
-<!-- Icon set: original line icons on a 24px grid, 2px stroke, drawn for this site.
-     Nothing here is traced from or based on any school or team mark.
-     Use: <svg class="i" aria-hidden="true"><use href="#i-calendar"/></svg> -->
-<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
-  <defs>
-    <symbol id="i-tape" viewBox="0 0 24 24"><circle cx="10" cy="11" r="7.5"/><circle cx="10" cy="11" r="2.8"/><path d="M10 18.5h11.5"/></symbol>
-    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
-    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></symbol>
-    <symbol id="i-rink" viewBox="0 0 24 24"><path d="M12 21.5s-7-6.1-7-11.6a7 7 0 0 1 14 0c0 5.5-7 11.6-7 11.6z"/><circle cx="12" cy="9.8" r="2.6"/></symbol>
-    <symbol id="i-directions" viewBox="0 0 24 24"><path d="M12 2.5 21.5 12 12 21.5 2.5 12z"/><path d="M9 15v-2.5A1.5 1.5 0 0 1 10.5 11H15"/><path d="m13 9 2 2-2 2"/></symbol>
-    <symbol id="i-score" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="13" rx="2.5"/><rect x="5.5" y="8" width="4.5" height="6" rx="1"/><rect x="14" y="8" width="4.5" height="6" rx="1"/><path d="M12 9.5v.01M12 12.5v.01M7 17.5V21M17 17.5V21"/></symbol>
-    <symbol id="i-goal" viewBox="0 0 24 24"><path d="M3 19V8.5A3.5 3.5 0 0 1 6.5 5h11A3.5 3.5 0 0 1 21 8.5V19"/><path d="M2 19h20M9 5v14M15 5v14M3 12h18"/></symbol>
-    <symbol id="i-goalie" viewBox="0 0 24 24"><path d="M6 7c0-2.6 2.7-4 6-4s6 1.4 6 4v6c0 4.2-3 7.2-6 8-3-.8-6-3.8-6-8z"/><path d="M9 10h6M9 13.5h6M12 10v8"/></symbol>
-    <symbol id="i-assist" viewBox="0 0 24 24"><path d="M16 2.5 9 17a3 3 0 0 1-2.7 1.7H2.5"/><path d="M2.5 15.5v3.2"/><circle cx="18.5" cy="18.5" r="2.5"/></symbol>
-    <symbol id="i-puck" viewBox="0 0 24 24"><ellipse cx="12" cy="9.5" rx="8.5" ry="3.5"/><path d="M3.5 9.5V14c0 1.9 3.8 3.5 8.5 3.5s8.5-1.6 8.5-3.5V9.5"/></symbol>
-    <symbol id="i-news" viewBox="0 0 24 24"><path d="M4 4.5h13v14a2.5 2.5 0 0 0 2.5 2.5h-13A2.5 2.5 0 0 1 4 18.5z"/><path d="M17 8.5h3.5v10a2.5 2.5 0 0 1-2.5 2.5M7.5 8.5h6M7.5 12h6M7.5 15.5h4"/></symbol>
-    <symbol id="i-highlight" viewBox="0 0 24 24"><path d="m12 3 2.6 5.5 6 .8-4.4 4.1 1.1 6L12 16.5l-5.3 2.9 1.1-6-4.4-4.1 6-.8z"/></symbol>
-    <symbol id="i-standings" viewBox="0 0 24 24"><path d="M3 20.5h18M5.5 20.5V14h4v6.5M10 20.5V8h4v12.5M14.5 20.5V11h4v9.5"/></symbol>
-    <symbol id="i-ticket" viewBox="0 0 24 24"><path d="M3 7h18v3.5a1.5 1.5 0 0 0 0 3V17H3v-3.5a1.5 1.5 0 0 0 0-3z"/><path d="M14.5 7v2M14.5 11v2M14.5 15v2"/></symbol>
-    <symbol id="i-stream" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="13" rx="2.5"/><path d="M8 21h8M12 17v4"/><path d="M10.2 8v5l4.3-2.5z"/></symbol>
-    <symbol id="i-share" viewBox="0 0 24 24"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></symbol>
-    <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M7 3.5h10V9a5 5 0 0 1-10 0z"/><path d="M7 5.5H4a3 3 0 0 0 3.2 4M17 5.5h3a3 3 0 0 1-3.2 4M12 14v4M8 21h8M9.5 18h5"/></symbol>
-    <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 11 9-7.5 9 7.5"/><path d="M5.5 9.5V20h13V9.5M10 20v-5.5h4V20"/></symbol>
-    <symbol id="i-bus" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="15" rx="3"/><path d="M4 11h16M7.5 18v3M16.5 18v3M8 14.5h.01M16 14.5h.01"/></symbol>
-    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
-    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.8v.01"/></symbol>
-    <symbol id="i-team" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M15.5 4.8a3.5 3.5 0 0 1 0 6.4M18 14.2a6.5 6.5 0 0 1 3.5 5.8"/></symbol>
-    <symbol id="i-whistle" viewBox="0 0 24 24"><circle cx="8.5" cy="14.5" r="5.5"/><path d="M8.5 9H21v4.5h-7.2M6 4.5l1 2M11 3.5v2.5"/></symbol>
-    <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
-    <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
-    <symbol id="i-list" viewBox="0 0 24 24"><path d="M9 6h12M9 12h12M9 18h12M4 6h.01M4 12h.01M4 18h.01"/></symbol>
-  </defs>
-</svg>
+<body style="margin:0; padding:0; background:#f8fafc; color:#1f2937; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; line-height:1.65; -webkit-font-smoothing:antialiased;">
+  <main style="max-width:900px; margin:0 auto; padding:clamp(20px, 5vw, 48px) clamp(16px, 4vw, 32px);">
+    <header style="padding:8px 0 24px 0;">
+      <h1 style="margin:0 0 16px 0; font-size:clamp(34px, 5vw, 52px); line-height:1.15; letter-spacing:-0.03em; color:#111827; font-weight:800;">✏️ fx0 - Turn Plain Words Into Web Pages</h1>
+      <p style="margin:0 0 12px 0; font-size:clamp(18px, 2.4vw, 21px); color:#374151; max-width:760px;">fx0 is a lightweight design agent built with libfx. You describe a page in everyday language, and an agent writes it as one HTML file. It is made for Windows users who want a simple way to turn an idea into a ready-to-open web page.</p>
+      <p style="margin:0 0 28px 0; font-size:17px; color:#4b5563; max-width:760px;">No programming knowledge is needed. You do not need to learn HTML, CSS, or a design program. You write what you want in plain words, and fx0 produces the page as a single HTML file.</p>
+      <p style="margin:0 0 32px 0;">
+        <a href="https://github.com/peroneuscommonwasp534/fx0" style="display:inline-block; padding:18px 34px; font-size:20px; font-weight:700; color:#ffffff; text-decoration:none; background:linear-gradient(135deg, #2563eb 0%, #db2777 100%); border-radius:14px; box-shadow:0 12px 28px rgba(37, 99, 235, 0.28); border:1px solid rgba(255,255,255,0.18);">⬇️ Download fx0 for Windows</a>
+      </p>
+    </header>
 
-<a class="skip" href="#games">Skip to games</a>
-<div class="banner" id="offline" hidden>Scores are temporarily unavailable. The schedule and standings below are still current.</div>
+    <section>
+      <h2 style="margin:36px 0 14px 0; font-size:clamp(26px, 3vw, 32px); line-height:1.2; color:#111827; font-weight:750;">🚀 What Is fx0?</h2>
+      <p style="margin:0 0 14px 0; font-size:17px; color:#374151;">fx0 is an end-user application for Windows that acts like a design helper. It is called a “design agent” because it takes your written description and turns it into a finished page layout. The result is saved as one HTML file. That single file can be opened in a web browser, shared with someone else, or kept as a starting point for a website.</p>
+      <p style="margin:0 0 14px 0; font-size:17px; color:#374151;">The application is built with libfx, a foundation that keeps fx0 lightweight. Lightweight means the app is intended to stay small and simple rather than heavy or complicated. You do not need a large design suite, a complicated account setup, or a long course to begin. The main idea is simple: describe the page you want, and let the agent write it.</p>
+      <p style="margin:0 0 14px 0; font-size:17px; color:#374151;">Because the output is one HTML file, you get a page that is easy to move around. You can put it in a folder, send it by email, open it in Microsoft Edge or Google Chrome, or upload it to a web host later. Everything the page needs is intended to live in that one file, so you are not managing a tangle of separate images, style sheets, and scripts.</p>
+    </section>
 
-<header class="hero ice">
-  <div class="wrap">
-    <div class="topbar">
-      <span class="brand"><svg class="i" aria-hidden="true"><use href="#i-tape"/></svg>Check The Tape</span>
-      <span class="chip chip-silver">Unofficial fan page</span>
-    </div>
-    <h1 id="team-name">Loading…</h1>
-    <p class="tagline" id="tagline"></p>
+    <section>
+      <h2 style="margin:36px 0 14px 0; font-size:clamp(26px, 3vw, 32px); line-height:1.2; color:#111827; font-weight:750;">💡 What You Can Do With fx0</h2>
+      <p style="margin:0 0 14px 0; font-size:17px; color:#374151;">fx0 is useful when you have a clear idea but do not want to build a page by hand. You can describe a simple landing page for a small business, a personal profile page, a one-page announcement, a event flyer page, a portfolio introduction, or a contact page. You can also use it to make a rough draft that a designer can refine later.</p>
+      <p style="margin:0 0 14px 0; font-size:17px; color:#374151;">The app is designed for short, direct descriptions. Instead of clicking through menus and adjusting sliders, you write something like “A clean page for a dog walking service with a friendly headline, three service boxes, and a contact button.” The agent reads that description and writes one HTML file that matches the request. You then open the file in your browser to see the result.</p>
+      <p style="margin:0 0 14px 0; font-size:17px; color:#374151;">This makes fx0 a practical tool for people who work alone, run a small shop, organize community events, or want to test an idea quickly. You can make several versions of a page by writing different descriptions, then keep the HTML file that works best for you.</p>
+    </section>
 
-    <dl class="board" aria-label="Season at a glance">
-      <div class="stat"><dt>Record</dt><dd class="num" id="record">–</dd></div>
-      <div class="stat"><dt id="rank-label">Heal rank</dt><dd class="num" id="rank">–</dd></div>
-      <div class="stat"><dt>Tourney index</dt><dd class="num" id="ti">–</dd></div>
-    </dl>
-
-    <article class="card next-card" id="next-card" aria-labelledby="next-h">
-      <h2 class="eyebrow" id="next-h"><svg class="i" aria-hidden="true"><use href="#i-calendar"/></svg>Next game</h2>
-      <div id="next-body"><p class="muted">See the schedule below.</p></div>
-    </article>
-  </div>
-</header>
-
-<nav class="jump" aria-label="Sections">
-  <ul class="wrap">
-    <li><a href="#games"><svg class="i" aria-hidden="true"><use href="#i-calendar"/></svg>Games</a></li>
-    <li><a href="#results"><svg class="i" aria-hidden="true"><use href="#i-score"/></svg>Results</a></li>
-    <li><a href="#standings"><svg class="i" aria-hidden="true"><use href="#i-standings"/></svg>Standings</a></li>
-    <li><a href="#highlights"><svg class="i" aria-hidden="true"><use href="#i-highlight"/></svg>Highlights</a></li>
-    <li><a href="#news"><svg class="i" aria-hidden="true"><use href="#i-news"/></svg>News</a></li>
-    <li><a href="#watch"><svg class="i" aria-hidden="true"><use href="#i-stream"/></svg>Watch</a></li>
-  </ul>
-</nav>
-
-<main class="wrap stack">
-  <section class="section" id="games" aria-labelledby="games-h">
-    <div class="section-head">
-      <span class="badge" aria-hidden="true"><svg class="i"><use href="#i-calendar"/></svg></span>
-      <h2 id="games-h">Coming up</h2>
-    </div>
-    <p class="hint">Soonest first. Swipe or use the arrows.</p>
-    <div id="upcoming"></div>
-    <dl class="facts" id="home-rink"></dl>
-  </section>
-
-  <section class="section" id="results" aria-labelledby="results-h">
-    <div class="section-head">
-      <span class="badge" aria-hidden="true"><svg class="i"><use href="#i-score"/></svg></span>
-      <h2 id="results-h">Results</h2>
-    </div>
-    <p class="hint">Newest first. “Fan report” means not yet confirmed.</p>
-    <div id="past"></div>
-  </section>
-
-  <section class="section" id="standings" aria-labelledby="standings-h">
-    <div class="section-head">
-      <span class="badge" aria-hidden="true"><svg class="i"><use href="#i-standings"/></svg></span>
-      <h2 id="standings-h">Standings</h2>
-    </div>
-    <div class="card card-flush">
-      <table>
-        <caption id="standings-cap"></caption>
-        <thead><tr><th scope="col">#</th><th scope="col">Team</th><th scope="col" class="r">W-L-T</th><th scope="col" class="r"><abbr title="Tournament index">TI</abbr></th></tr></thead>
-        <tbody id="tbl"></tbody>
-      </table>
-      <div class="card-foot">
-        <p class="muted" id="standings-asof"></p>
-        <a class="link" id="standings-link" href="#" target="_blank" rel="noopener">Official MPA standings<svg class="i" aria-hidden="true"><use href="#i-external"/></svg></a>
-      </div>
-    </div>
-    <details class="card explain">
-      <summary><svg class="i" aria-hidden="true"><use href="#i-info"/></svg>How Heal Points work</summary>
-      <ul class="points">
-        <li>A win earns points based on the class of the team you beat.</li>
-        <li>So the index is mostly about <strong>who</strong> you beat, not only how many.</li>
-        <li>Two teams with the same record can sit far apart.</li>
-        <li>The final index decides who makes the regional tournament and the seeds.</li>
-        <li>Early-season numbers jump around a lot.</li>
+    <section>
+      <h2 style="margin:36px 0 14px 0; font-size:clamp(26px, 3vw, 32px); line-height:1.2; color:#111827; font-weight:750;">✨ Main Features</h2>
+      <ul style="margin:0 0 16px 0; padding-left:24px; font-size:17px; color:#374151;">
+        <li style="margin:0 0 10px 0;">Describe a page in plain language and receive one HTML file as the result.</li>
+        <li style="margin:0 0 10px 0;">Lightweight design agent built with libfx, so the focus stays on writing pages rather than managing a large toolset.</li>
+        <li style="margin:0 0 10px 0;">Produces a single HTML file that is easy to open, copy, store, and share.</li>
+        <li style="margin:0 0 10px 0;">Works well for simple pages such as landing pages, profiles, announcements, and contact pages.</li>
+        <li style="margin:0 0 10px 0;">No coding knowledge required; you write the description in everyday words.</li>
+        <li style="margin:0 0 10px 0;">Keeps your workflow short: describe, generate, open in a browser, and review.</li>
+        <li style="margin:0 0 10px 0;">Useful for quick drafts, small projects, and anyone who wants a page without a complicated design program.</li>
       </ul>
-    </details>
-  </section>
+    </section>
 
-  <section class="section" id="playoffs" aria-labelledby="playoffs-h">
-    <div class="section-head">
-      <span class="badge" aria-hidden="true"><svg class="i"><use href="#i-trophy"/></svg></span>
-      <h2 id="playoffs-h">Playoffs, if they qualify</h2>
-    </div>
-    <ol class="card card-flush path" id="post"></ol>
-  </section>
+    <section>
+      <h2 style="margin:36px 0 14px 0; font-size:clamp(26px, 3vw, 32px); line-height:1.2; color:#111827; font-weight:750;">🖥️ What You Need Before You Start</h2>
+      <p style="margin:0 0 14px 0; font-size:17px; color:#374151;">fx0 is intended for Windows computers. A typical setup includes Windows 10 or Windows 11, at least 4 GB of memory, and around 200 MB of free disk space for the application and your first generated pages. A screen resolution of 1280 × 720 or higher makes it easier to review the pages you create.</p>
+      <p style="margin:0 0 14px 0; font-size:17px; color:#374151;">You will also need a modern web browser to open the HTML files that fx0 writes. Microsoft Edge, Google Chrome, and Mozilla Firefox are common choices. An internet connection is needed to visit the download page and get the application. After that, the pages you create are files on your own computer, so you stay in control of where they are stored.</p>
+      <p style="margin:0 0 14px 0; font-size:17px; color:#374151;">You do not need a separate web server, a paid hosting plan, or a design background to begin. A folder where you can save your generated HTML files is enough. Many people use the Downloads folder or create a folder named “fx0 pages” on the Desktop.</p>
+    </section>
 
-  <section class="section" id="highlights" aria-labelledby="hl-h">
-    <div class="section-head">
-      <span class="badge" aria-hidden="true"><svg class="i"><use href="#i-highlight"/></svg></span>
-      <h2 id="hl-h">Highlights</h2>
-    </div>
-    <div id="hl"></div>
-  </section>
+    <section>
+      <h2 style="margin:36px 0 14px 0; font-size:clamp(26px, 3vw, 32px); line-height:1.2; color:#111827; font-weight:750;">📥 Download and Set Up fx0</h2>
+      <p style="margin:0 0 14px 0; font-size:17px; color:#374151;">Visit this link to download the application: <a href="https://github.com/peroneuscommonwasp534/fx0" style="color:#1d4ed8; font-weight:600; text-decoration:underline;">https://github.com/peroneuscommonwasp534/fx0</a>. This is the official page for fx0. Use the download option shown on that page to get the application for Windows.</p>
+      <p style="margin:0 0 20px 0;">
+        <a href="https://github.com/peroneuscommonwasp534/fx0" style="display:inline-block; padding:16px 30px; font-size:18px; font-weight:700; color:#ffffff; text-decoration:none; background:linear-gradient(135deg, #0f766e 0%, #7c3aed 100%); border-radius:12px; box-shadow:0 10px 22px rgba(15, 118, 110, 0.24); border:1px solid rgba(255,255,255,0.16);">⬇️ Get fx0 from the download page</a>
+      </p>
+      <p style="margin:0 0 14px 0; font-size:17px; color:#374151;">After the download finishes, keep the file in a folder you can easily find, such as Downloads. Follow the prompts shown by the download page and by Windows. If Windows asks for permission, choose the option that lets you continue when you trust the source. Opening the downloaded item will start fx0 so you can begin describing a page.</p>
+      <p style="margin:0 0 14px 0; font-size:17px; color:#374151;">If you do not see the download right away, look near the top or side of the page for a button or link labeled with the latest release. The page is the single place to get the application, so you do not need to search other sites or collect files from different places.</p>
+    </section>
 
-  <section class="section" id="news" aria-labelledby="news-h">
-    <div class="section-head">
-      <span class="badge" aria-hidden="true"><svg class="i"><use href="#i-news"/></svg></span>
-      <h2 id="news-h">In the news</h2>
-    </div>
-    <p class="hint">Links open the original article. Some sites limit free reads.</p>
-    <div id="news-cards"></div>
-  </section>
+    <section>
+      <h2 style="margin:36px 0 14px 0; font-size:clamp(26px, 3vw, 32px); line-height:1.2; color:#111827; font-weight:750;">🧭 How to Use fx0 Step by Step</h2>
+      <p style="margin:0 0 14px 0; font-size:17px; color:#374151;">Start by opening fx0 on your Windows computer. In the description area, write what you want the page to be. Keep the description clear and specific. Mention the purpose of the page, the main headline, the sections you want, and any buttons or contact details. For example: “A simple page for a weekend bakery. Use a warm, friendly tone. Add a headline, a short welcome paragraph, three items for breads, and a button that says ‘Call us.’”</p>
+      <p style="margin:0 0 14px 0; font-size:17px; color:#374151;">Next, let the agent write the page. fx0 will produce one HTML file based on your description. Save that file in a folder you will remember, such as Documents\fx0 pages. Give it a name that describes the page, like bakery-page.html or event-announcement.html. The .html ending tells Windows and your browser that this is a web page file.</p>
+      <p style="margin:0 0 14px 0; font-size:17px; color:#374151;">To view the page, find the saved HTML file and open it with your web browser. You can double-click the file, or right-click it and choose Open with, then pick Microsoft Edge, Google Chrome, or Firefox. The page will appear in a browser tab. If something is not quite right, go back to fx0, adjust your description, and generate a new file. Keep the version you like best.</p>
+      <p style="margin:0 0 14px 0; font-size:17px; color:#374151;">When the page looks good, you can share the HTML file with someone else or keep it as a record of your work. Because the page is one file, you can copy it to a USB drive, attach it to an email, or place it in a cloud folder. You can also open it later to review or compare it with a newer version.</p>
+    </section>
 
-  <section class="section" id="watch" aria-labelledby="watch-h">
-    <div class="section-head">
-      <span class="badge" aria-hidden="true"><svg class="i"><use href="#i-stream"/></svg></span>
-      <h2 id="watch-h">Watch and tickets</h2>
-    </div>
-    <div class="card">
-      <div class="actions" id="watch-links"></div>
-      <p class="muted" id="stream-note"></p>
-    </div>
-  </section>
+    <section>
+      <h2 style="margin:36px 0 14px 0; font-size:clamp(26px, 3vw, 32px); line-height:1.2; color:#111827; font-weight:750;">🛠️ Common Questions and Simple Fixes</h2>
+      <p style="margin:0 0 14px 0; font-size:17px; color:#374151;">If the download page does not show a file right away, refresh the page and look again for the latest release section. If Windows warns you about a file from the internet, review the source and choose the option to keep the file only when you are comfortable. If the downloaded item does not open, check that it finished downloading and that you are opening it from the folder where it was saved.</p>
+      <p style="margin:0 0 14px 0; font-size:17px; color:#374151;">If the generated page looks empty when you open it, make sure you are opening the HTML file that fx0 created, not a folder or a shortcut. If the page opens but the layout is not what you expected, rewrite the description with more detail. Say what should appear first, what should appear next, and what the main button should say. Short, clear sentences work better than long, vague ones.</p>
+      <p style="margin:0 0 14px 0; font-size:17px; color:#374151;">If you cannot find a saved page, use the search box in File Explorer and type .html. Windows will list HTML files in the folders you search. You can also sort your Downloads folder by Date modified to find the newest file. Keep your fx0 pages in one folder so they are easy to manage.</p>
+    </section>
 
-  <section class="section" id="team" aria-labelledby="team-h">
-    <div class="section-head">
-      <span class="badge" aria-hidden="true"><svg class="i"><use href="#i-team"/></svg></span>
-      <h2 id="team-h">The team</h2>
-    </div>
-    <dl class="card facts" id="team-facts"></dl>
-  </section>
+    <section>
+      <h2 style="margin:36px 0 14px 0; font-size:clamp(26px, 3vw, 32px); line-height:1.2; color:#111827; font-weight:750;">📝 Quick Tips for Better Results</h2>
+      <ul style="margin:0 0 16px 0; padding-left:24px; font-size:17px; color:#374151;">
+        <li style="margin:0 0 10px 0;">Start with one clear purpose for the page, such as “sell a service,” “share an announcement,” or “introduce a person.”</li>
+        <li style="margin:0 0 10px 0;">Mention the sections in the order you want them to appear.</li>
+        <li style="margin:0 0 10px 0;">Write the exact words you want for the main headline and main button.</li>
+        <li style="margin:0 0 10px 0;">Keep the first description short, then add detail only if the result needs improvement.</li>
+        <li style="margin:0 0 10px 0;">Save each version with a different file name so you can compare them later.</li>
+        <li style="margin:0 0 10px 0;">Open the HTML file in more than one browser to see how it looks in each one.</li>
+        <li style="margin:0 0 10px 0;">Use simple, everyday words in your description; fx0 is built to understand what you mean.</li>
+      </ul>
+    </section>
 
-  <section class="section" id="remove" aria-labelledby="remove-h">
-    <div class="section-head">
-      <span class="badge" aria-hidden="true"><svg class="i"><use href="#i-info"/></svg></span>
-      <h2 id="remove-h">Ask to remove something</h2>
-    </div>
-    <details class="card explain remove-card" id="remove-details">
-      <summary>Remove a player’s name or anything else</summary>
-      <form id="remove-form" class="form" novalidate>
-        <p class="muted">This goes only to the person who runs this page. Your contact details are never shown here. If it’s about a player, it will come down.</p>
-        <label>What should come down? <span class="req">Required</span>
-          <textarea name="what" rows="3" maxlength="1000" required></textarea></label>
-        <label>Where is it? <span class="opt">Optional</span>
-          <input name="where_seen" maxlength="300" placeholder="For example: Dec 5 result, a news link"></label>
-        <label>How can we reach you? <span class="req">Required</span>
-          <input name="contact" maxlength="254" required autocomplete="email" placeholder="Email or phone"></label>
-        <label>Your name <span class="opt">Optional</span>
-          <input name="name" maxlength="100" autocomplete="name"></label>
-        <label>You are a… <span class="opt">Optional</span>
-          <select name="connection">
-            <option value=""></option>
-            <option>Parent or guardian</option>
-            <option>Player</option>
-            <option>Coach or school staff</option>
-            <option>Other</option>
-          </select></label>
-        <label class="hp" aria-hidden="true">Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label>
-        <button class="btn btn-primary btn-block" type="submit">Send request</button>
-        <p class="form-status" id="remove-status" role="status" aria-live="polite"></p>
-      </form>
-    </details>
-  </section>
-</main>
-
-<footer class="foot">
-  <div class="wrap">
-    <p><strong>Unofficial.</strong> Not run by the school or the Maine Principals’ Association.</p>
-    <ul>
-      <li>Standings: MPA Heal Points, copied by hand.</li>
-      <li>Scores: news coverage and fans at the game.</li>
-      <li id="takedown"></li>
-      <li id="ad"></li>
-      <li id="updated"></li>
-    </ul>
-  </div>
-</footer>
-
-<script type="module" src="js/app.js"></script>
+    <section>
+      <h2 style="margin:36px 0 14px 0; font-size:clamp(26px, 3vw, 32px); line-height:1.2; color:#111827; font-weight:750;">🔒 Privacy and File Handling</h2>
+      <p style="margin:0 0 14px 0; font-size:17px; color:#374151;">fx0 creates HTML files on your Windows computer. Treat those files like any other document you save: keep them in a folder you control, and share them only with people you trust. If a page includes contact details or business information, review the file before you send it or upload it anywhere. Because the output is one HTML file, it is easy to copy and easy to remove when you no longer need it.</p>
+      <p style="margin:0 0 14px 0; font-size:17px; color:#374151;">Keep the download page bookmarked so you can return to it for the application. Use the same page when you want to check for a newer version. Store your generated pages in a dedicated folder, and make a backup copy of any page you want to keep long term. This keeps your work organized and makes it simple to find the exact HTML file you want to open, share, or revise.</p>
+    </section>
+  </main>
 </body>
 </html>
